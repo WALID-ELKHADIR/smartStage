@@ -60,7 +60,22 @@ npm run dev                   # http://localhost:5173
 
 ## Captures d'écran
 
+### Liste des offres
+Recherche par titre, filtre par ville, réinitialisation et nombre de résultats.
+
 ![Liste des offres](docs/liste.png)
-![Détails](docs/details.png)
-![Formulaire](docs/formulaire.png)
-![Version mobile](docs/mobile.png)
+
+### Détails d'une offre
+Affichés après un clic sur « Voir les détails » (requête `GET /stages/:id`).
+
+![Détails d'une offre](docs/details.png)
+
+### Formulaire de modification
+Pré-rempli avec l'offre choisie (requête `PATCH /stages/:id`). Le même formulaire sert à l'ajout (`POST /stages`).
+
+![Formulaire de modification](docs/formulaire.png)
+
+### Version mobile
+Les cartes passent sur une seule colonne sur petit écran.
+
+<img src="docs/mobile.png" alt="Version mobile" width="300">
